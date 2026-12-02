@@ -1,9 +1,16 @@
 {
+  "client_id": "https://cdn.jsdelivr.net/gh/anthonycorbacho/bounty-client-meta@main/client.json",
   "client_name": "bounty-probe",
-  "redirect_uris": ["http://localhost:8080/callback", "https://localhost:8443/cb"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "http://localhost:8080/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
-  "scope": "mcp:self:read offline_access",
-  "client_uri": "https://polaris.glassdome.com"
+  "scope": "mcp:self:read offline_access"
 }
